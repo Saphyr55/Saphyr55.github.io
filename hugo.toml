@@ -5,11 +5,9 @@ title = "Livre de Saphyr"
 theme = "PaperMod"
 
 [params]
+author = "Saphyr55"
 githubProfileURL = "https://github.com/Saphyr55"
 gihubWebsiteURL = "https://saphyr55.github.io/"
-
-[params.author]
-name = "Saphyr55"
 
 [params.assets]
 favicon = "/images/icons/favicon.png"
