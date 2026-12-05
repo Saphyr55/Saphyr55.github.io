@@ -6,8 +6,14 @@ theme = "PaperMod"
 
 [params]
 author = "Saphyr55"
-githubProfileURL = "https://github.com/Saphyr55"
+githubProfileURL = "https://github.com/Saphyr55/"
 gihubWebsiteURL = "https://saphyr55.github.io/"
+ShowBreadCrumbs = true
 
 [params.assets]
 favicon = "/images/icons/favicon.png"
+
+[menu]
+main = [
+  { identifier = "projects", name = "Mes Projets", url = "projects", weight = 42 },
+]
