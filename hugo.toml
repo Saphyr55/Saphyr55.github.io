@@ -1,0 +1,15 @@
+baseURL = "https://saphyr55.github.io/"
+locale = "fr-fr"
+title = "Livre de Saphyr"
+
+theme = "PaperMod"
+
+[params]
+githubProfileURL = "https://github.com/Saphyr55"
+gihubWebsiteURL = "https://saphyr55.github.io/"
+
+[params.author]
+name = "Saphyr55"
+
+[params.assets]
+favicon = "/images/icons/favicon.png"

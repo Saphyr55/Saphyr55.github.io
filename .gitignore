@@ -1,0 +1,35 @@
+
+# Hugo
+/public/
+/resources/
+/.hugo_build.lock
+/vendor/
+
+# npm
+/node_modules/
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# VS Code
+.vscode/
+
+# IDEs
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.bak
+
+# Environment variables
+.env
+.env.*
+!.env.example
